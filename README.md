@@ -1,6 +1,6 @@
 # YoRHa Expedition Weather 1.3.1
 
-用于 Wear OS 的 YoRHa 风格表盘，采用 Watch Face Format（WFF）3。显示时间、日期、电量、天气、心率、步数，以及底部的 **SUNRISE / SUNSET** 和 **FEELS LIKE**。表盘固定文字和单位均为英文；没有读数时显示占位，不填入虚构数据。
+用于 Wear OS 的 YoRHa 风格表盘，采用 Watch Face Format（WFF）3。显示时间、日期、电量、天气、心率、步数，以及底部的 **SUNRISE / SUNSET** 和 **FEELS LIKE**。表盘固定文字和单位均为英文；没有读数时显示占位。
 
 - 应用名：**YoRHa Expedition Weather**
 - 包名：`com.yorha.expedition.weather`
