@@ -30,7 +30,7 @@
 若电脑已完成 ADB 配对，也可运行：
 
 ```bash
-./tools/install.sh 手表IP:连接端口
+bash ./tools/install.sh 手表IP:连接端口
 ```
 
 这里填写无线调试的连接端口，不是配对端口。
@@ -66,8 +66,11 @@
 export JAVA_HOME="你的JDK17目录"
 export PATH="$JAVA_HOME/bin:$PATH"
 export ANDROID_HOME="你的Android SDK目录"
+chmod +x gradlew tools/*.sh
 ./tools/build.sh
 ```
+
+网页上传或 ZIP 下载可能不保留脚本执行权限，上面的 `chmod` 用于恢复权限。
 
 也可以在本地 `local.properties` 中设置 `sdk.dir`。脚本生成表盘 XML，执行 APK 构建、Lint、官方格式与内存检查，再把 APK 放到 `dist/`。
 
