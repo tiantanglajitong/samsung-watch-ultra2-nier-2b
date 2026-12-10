@@ -1,0 +1,1297 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480" clipShape="CIRCLE">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="10:08:00" />
+  <Scene backgroundColor="#000000">
+    <Group name="interactive" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="background" />
+      </PartImage>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Rectangle x="0" y="0" width="480" height="480">
+          <Fill color="#FF000000">
+            <LinearGradient startX="0" startY="180" endX="0" endY="425" colors="#00000000 #35000000 #A0000000" positions="0 0.4 1" />
+          </Fill>
+        </Rectangle>
+        <Ellipse x="4" y="4" width="472" height="472">
+          <Stroke color="#716B60" thickness="0.9" />
+        </Ellipse>
+        <Line startX="240.0" startY="19.0" endX="240.0" endY="10.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="263.52" startY="16.23" endX="264.04" endY="11.26">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="286.78" startY="19.92" endX="287.82" endY="15.03">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="309.53" startY="26.01" endX="311.07" endY="21.26">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="331.52" startY="34.45" endX="333.55" endY="29.88">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="350.5" startY="48.61" endX="355.0" endY="40.81">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="372.25" startY="57.97" endX="375.19" endY="53.93">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="390.55" startY="72.79" endX="393.9" endY="69.08">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="407.21" startY="89.45" endX="410.92" endY="86.1">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="422.03" startY="107.75" endX="426.07" endY="104.81">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="431.39" startY="129.5" endX="439.19" endY="125.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="445.55" startY="148.48" endX="450.12" endY="146.45">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="453.99" startY="170.47" endX="458.74" endY="168.93">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="460.08" startY="193.22" endX="464.97" endY="192.18">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="463.77" startY="216.48" endX="468.74" endY="215.96">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="461.0" startY="240.0" endX="470.0" endY="240.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="463.77" startY="263.52" endX="468.74" endY="264.04">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="460.08" startY="286.78" endX="464.97" endY="287.82">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="453.99" startY="309.53" endX="458.74" endY="311.07">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="445.55" startY="331.52" endX="450.12" endY="333.55">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="431.39" startY="350.5" endX="439.19" endY="355.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="422.03" startY="372.25" endX="426.07" endY="375.19">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="407.21" startY="390.55" endX="410.92" endY="393.9">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="390.55" startY="407.21" endX="393.9" endY="410.92">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="372.25" startY="422.03" endX="375.19" endY="426.07">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="350.5" startY="431.39" endX="355.0" endY="439.19">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="331.52" startY="445.55" endX="333.55" endY="450.12">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="309.53" startY="453.99" endX="311.07" endY="458.74">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="286.78" startY="460.08" endX="287.82" endY="464.97">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="263.52" startY="463.77" endX="264.04" endY="468.74">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="240.0" startY="461.0" endX="240.0" endY="470.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="216.48" startY="463.77" endX="215.96" endY="468.74">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="193.22" startY="460.08" endX="192.18" endY="464.97">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="170.47" startY="453.99" endX="168.93" endY="458.74">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="148.48" startY="445.55" endX="146.45" endY="450.12">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="129.5" startY="431.39" endX="125.0" endY="439.19">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="107.75" startY="422.03" endX="104.81" endY="426.07">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="89.45" startY="407.21" endX="86.1" endY="410.92">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="72.79" startY="390.55" endX="69.08" endY="393.9">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="57.97" startY="372.25" endX="53.93" endY="375.19">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="48.61" startY="350.5" endX="40.81" endY="355.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="34.45" startY="331.52" endX="29.88" endY="333.55">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="26.01" startY="309.53" endX="21.26" endY="311.07">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="19.92" startY="286.78" endX="15.03" endY="287.82">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="16.23" startY="263.52" endX="11.26" endY="264.04">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="19.0" startY="240.0" endX="10.0" endY="240.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="16.23" startY="216.48" endX="11.26" endY="215.96">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="19.92" startY="193.22" endX="15.03" endY="192.18">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="26.01" startY="170.47" endX="21.26" endY="168.93">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="34.45" startY="148.48" endX="29.88" endY="146.45">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="48.61" startY="129.5" endX="40.81" endY="125.0">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="57.97" startY="107.75" endX="53.93" endY="104.81">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="72.79" startY="89.45" endX="69.08" endY="86.1">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="89.45" startY="72.79" endX="86.1" endY="69.08">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="107.75" startY="57.97" endX="104.81" endY="53.93">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="129.5" startY="48.61" endX="125.0" endY="40.81">
+          <Stroke color="#BFB7A8" thickness="1.1" cap="BUTT" />
+        </Line>
+        <Line startX="148.48" startY="34.45" endX="146.45" endY="29.88">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="170.47" startY="26.01" endX="168.93" endY="21.26">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="193.22" startY="19.92" endX="192.18" endY="15.03">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="216.48" startY="16.23" endX="215.96" endY="11.26">
+          <Stroke color="#BFB7A8" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="235" startY="12" endX="240" endY="21">
+          <Stroke color="#DED5C3" thickness="2" cap="BUTT" />
+        </Line>
+        <Line startX="240" startY="21" endX="245" endY="12">
+          <Stroke color="#DED5C3" thickness="2" cap="BUTT" />
+        </Line>
+        <Line startX="235" startY="12" endX="245" endY="12">
+          <Stroke color="#DED5C3" thickness="2" cap="BUTT" />
+        </Line>
+        <Line startX="211" startY="257" endX="449" endY="257">
+          <Stroke color="#BFB7A8" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="319" startY="275" endX="319" endY="318">
+          <Stroke color="#716B60" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="80" startY="334" endX="431" endY="334">
+          <Stroke color="#BFB7A8" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="270" startY="352" endX="270" endY="397">
+          <Stroke color="#716B60" thickness="0.7" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="78" endX="352" endY="91">
+          <Stroke color="#DED5C3" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="78" endX="374" endY="91">
+          <Stroke color="#DED5C3" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="74" endX="348" endY="95">
+          <Stroke color="#DED5C3" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="74" endX="378" endY="95">
+          <Stroke color="#DED5C3" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="70" endX="344" endY="99">
+          <Stroke color="#DED5C3" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="70" endX="382" endY="99">
+          <Stroke color="#DED5C3" thickness="0.8" cap="BUTT" />
+        </Line>
+        <Line startX="363" startY="68" endX="363" endY="105">
+          <Stroke color="#DED5C3" thickness="1" cap="BUTT" />
+        </Line>
+        <Rectangle x="374" y="146" width="18" height="9">
+          <Stroke color="#DED5C3" thickness="1" />
+        </Rectangle>
+        <Rectangle x="392" y="149" width="2" height="3">
+          <Fill color="#DED5C3" />
+        </Rectangle>
+        <Ellipse x="338" y="293" width="31" height="31">
+          <Stroke color="#BFB7A8" thickness="2" />
+        </Ellipse>
+      </PartDraw>
+      <PartText x="313" y="103" width="106" height="24">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="23" color="#DED5C3">YoRHa</Font>
+        </Text>
+      </PartText>
+      <PartText x="310" y="127" width="113" height="14">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="10" color="#DED5C3">E X P E D I T I O N</Font>
+        </Text>
+      </PartText>
+      <PartText x="397" y="140" width="43" height="21">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="15" color="#DED5C3">
+            <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" />
+            </Template>
+          </Font>
+        </Text>
+      </PartText>
+      <DigitalClock x="197" y="157" width="310" height="78" scaleX="0.84" pivotX="0" pivotY="0">
+        <TimeText x="0" y="0" width="310" height="78" format="hh:mm" hourFormat="24" align="CENTER">
+          <Font family="orbitron_semibold" size="84.27669902912622" color="#DED5C3" />
+        </TimeText>
+      </DigitalClock>
+      <PartText x="243" y="232" width="189" height="22">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="17" color="#DED5C3">
+            <Template>%s  %s %02d<Parameter expression="[DAY_OF_WEEK_S]" />
+              <Parameter expression="[MONTH_S]" />
+              <Parameter expression="[DAY]" />
+            </Template>
+          </Font>
+        </Text>
+        <Localization locales="en_US" />
+      </PartText>
+      <PartText x="31" y="241" width="116" height="21">
+        <Text align="START" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="13" color="#DED5C3">WEATHER</Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="available">[WEATHER.IS_AVAILABLE] == 1</Expression>
+        </Expressions>
+        <Compare expression="available">
+          <Condition>
+            <Expressions>
+              <Expression name="celsius">[WEATHER.TEMPERATURE_UNIT] == 1</Expression>
+              <Expression name="fahrenheit">[WEATHER.TEMPERATURE_UNIT] == 2</Expression>
+            </Expressions>
+            <Compare expression="celsius">
+              <PartText x="66" y="268" width="84" height="31">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                  <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                    <Template>%d°C<Parameter expression="[WEATHER.TEMPERATURE]" />
+                    </Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="fahrenheit">
+              <PartText x="66" y="268" width="84" height="31">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                  <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                    <Template>%d°F<Parameter expression="[WEATHER.TEMPERATURE]" />
+                    </Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Default>
+              <PartText x="66" y="268" width="84" height="31">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                  <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                    <Template>%d°<Parameter expression="[WEATHER.TEMPERATURE]" />
+                    </Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Default>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_sun">[WEATHER.CONDITION] == 1 || [WEATHER.CONDITION] == 8</Expression>
+            </Expressions>
+            <Compare expression="condition_sun">
+              <Group name="weather_sun" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="15" y="4" width="13" height="13">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Line startX="30.5" startY="10.5" endX="33.5" endY="10.5">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="27.86396103067893" startY="16.86396103067893" endX="29.98528137423857" endY="18.985281374238568">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="21.5" startY="19.5" endX="21.5" endY="22.5">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="15.136038969321072" startY="16.86396103067893" endX="13.01471862576143" endY="18.98528137423857">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="12.5" startY="10.500000000000002" endX="9.5" endY="10.500000000000002">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="15.13603896932107" startY="4.136038969321072" endX="13.014718625761429" endY="2.0147186257614305">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="21.5" startY="1.5" endX="21.499999999999996" endY="-1.5">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="27.863961030678926" startY="4.136038969321071" endX="29.985281374238568" endY="2.0147186257614287">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_cloud">[WEATHER.CONDITION] == 2</Expression>
+            </Expressions>
+            <Compare expression="condition_cloud">
+              <Group name="weather_cloud" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="2" y="13" width="17" height="15">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="11" y="9" width="18" height="19">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="22" y="16" width="11" height="12">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Rectangle x="9" y="21" width="18" height="7">
+                    <Fill color="#DED5C3" />
+                  </Rectangle>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_fog">[WEATHER.CONDITION] == 3 || [WEATHER.CONDITION] == 13 || [WEATHER.CONDITION] == 15</Expression>
+            </Expressions>
+            <Compare expression="condition_fog">
+              <Group name="weather_fog" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="2" y="13" width="17" height="15">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="11" y="9" width="18" height="19">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="22" y="16" width="11" height="12">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Rectangle x="9" y="21" width="18" height="7">
+                    <Fill color="#DED5C3" />
+                  </Rectangle>
+                  <Line startX="3" startY="31" endX="31" endY="31">
+                    <Stroke color="#BFB7A8" thickness="1.3" cap="BUTT" />
+                  </Line>
+                  <Line startX="7" startY="34" endX="26" endY="34">
+                    <Stroke color="#BFB7A8" thickness="1.3" cap="BUTT" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_rain">[WEATHER.CONDITION] == 4 || [WEATHER.CONDITION] == 6 || [WEATHER.CONDITION] == 12</Expression>
+            </Expressions>
+            <Compare expression="condition_rain">
+              <Group name="weather_rain" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="2" y="13" width="17" height="15">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="11" y="9" width="18" height="19">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="22" y="16" width="11" height="12">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Rectangle x="9" y="21" width="18" height="7">
+                    <Fill color="#DED5C3" />
+                  </Rectangle>
+                  <Line startX="9" startY="30" endX="7" endY="34">
+                    <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+                  </Line>
+                  <Line startX="18" startY="30" endX="16" endY="34">
+                    <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+                  </Line>
+                  <Line startX="27" startY="30" endX="25" endY="34">
+                    <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_snow">[WEATHER.CONDITION] == 5 || [WEATHER.CONDITION] == 7 || [WEATHER.CONDITION] == 10 || [WEATHER.CONDITION] == 11</Expression>
+            </Expressions>
+            <Compare expression="condition_snow">
+              <Group name="weather_snow" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="2" y="13" width="17" height="15">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="11" y="9" width="18" height="19">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="22" y="16" width="11" height="12">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Rectangle x="9" y="21" width="18" height="7">
+                    <Fill color="#DED5C3" />
+                  </Rectangle>
+                  <Line startX="7" startY="32" endX="11" endY="32">
+                    <Stroke color="#DED5C3" thickness="1" cap="BUTT" />
+                  </Line>
+                  <Line startX="9" startY="30" endX="9" endY="34">
+                    <Stroke color="#DED5C3" thickness="1" cap="BUTT" />
+                  </Line>
+                  <Line startX="22" startY="32" endX="26" endY="32">
+                    <Stroke color="#DED5C3" thickness="1" cap="BUTT" />
+                  </Line>
+                  <Line startX="24" startY="30" endX="24" endY="34">
+                    <Stroke color="#DED5C3" thickness="1" cap="BUTT" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_thunder">[WEATHER.CONDITION] == 9</Expression>
+            </Expressions>
+            <Compare expression="condition_thunder">
+              <Group name="weather_thunder" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="2" y="13" width="17" height="15">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="11" y="9" width="18" height="19">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="22" y="16" width="11" height="12">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Rectangle x="9" y="21" width="18" height="7">
+                    <Fill color="#DED5C3" />
+                  </Rectangle>
+                  <Line startX="19" startY="24" endX="15" endY="30">
+                    <Stroke color="#C98275" thickness="2" cap="BUTT" />
+                  </Line>
+                  <Line startX="15" startY="30" endX="20" endY="30">
+                    <Stroke color="#C98275" thickness="2" cap="BUTT" />
+                  </Line>
+                  <Line startX="20" startY="30" endX="16" endY="35">
+                    <Stroke color="#C98275" thickness="2" cap="BUTT" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="condition_partly">[WEATHER.CONDITION] == 14</Expression>
+            </Expressions>
+            <Compare expression="condition_partly">
+              <Group name="weather_partly" x="28" y="264" width="34" height="34">
+                <PartDraw x="0" y="0" width="34" height="34">
+                  <Ellipse x="15" y="4" width="13" height="13">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Line startX="30.5" startY="10.5" endX="33.5" endY="10.5">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="27.86396103067893" startY="16.86396103067893" endX="29.98528137423857" endY="18.985281374238568">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="21.5" startY="19.5" endX="21.5" endY="22.5">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="15.136038969321072" startY="16.86396103067893" endX="13.01471862576143" endY="18.98528137423857">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="12.5" startY="10.500000000000002" endX="9.5" endY="10.500000000000002">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="15.13603896932107" startY="4.136038969321072" endX="13.014718625761429" endY="2.0147186257614305">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="21.5" startY="1.5" endX="21.499999999999996" endY="-1.5">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Line startX="27.863961030678926" startY="4.136038969321071" endX="29.985281374238568" endY="2.0147186257614287">
+                    <Stroke color="#DED5C3" thickness="1.4" cap="BUTT" />
+                  </Line>
+                  <Ellipse x="2" y="13" width="17" height="15">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="11" y="9" width="18" height="19">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Ellipse x="22" y="16" width="11" height="12">
+                    <Fill color="#DED5C3" />
+                  </Ellipse>
+                  <Rectangle x="9" y="21" width="18" height="7">
+                    <Fill color="#DED5C3" />
+                  </Rectangle>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="unknown_condition">[WEATHER.CONDITION] == 0</Expression>
+            </Expressions>
+            <Compare expression="unknown_condition">
+              <PartText x="28" y="269" width="34" height="29">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+                  <Font family="zen_kaku_gothic_new_medium" size="25" color="#DED5C3">?</Font>
+                </Text>
+              </PartText>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="available">[WEATHER.DAYS.0.IS_AVAILABLE] == 1</Expression>
+            </Expressions>
+            <Compare expression="available">
+              <PartText x="31" y="305" width="119" height="19">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                  <Font family="zen_kaku_gothic_new_medium" size="13" color="#DED5C3">
+                    <Template>H %d°  L %d°<Parameter expression="[WEATHER.DAYS.0.TEMPERATURE_HIGH]" />
+                      <Parameter expression="[WEATHER.DAYS.0.TEMPERATURE_LOW]" />
+                    </Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Default>
+              <PartText x="31" y="305" width="119" height="19">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+                  <Font family="zen_kaku_gothic_new_medium" size="13" color="#BFB7A8">H --°  L --°</Font>
+                </Text>
+              </PartText>
+            </Default>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="weather_error">[WEATHER.IS_ERROR] == 1</Expression>
+            </Expressions>
+            <Compare expression="weather_error">
+              <PartText x="143" y="268" width="9" height="17">
+                <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+                  <Font family="zen_kaku_gothic_new_medium" size="14" color="#C98275">!</Font>
+                </Text>
+              </PartText>
+            </Compare>
+          </Condition>
+        </Compare>
+        <Default>
+          <PartText x="66" y="268" width="84" height="31">
+            <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+              <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--°</Font>
+            </Text>
+          </PartText>
+          <PartText x="28" y="269" width="34" height="29">
+            <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+              <Font family="zen_kaku_gothic_new_medium" size="25" color="#BFB7A8">?</Font>
+            </Text>
+          </PartText>
+          <PartText x="31" y="305" width="119" height="19">
+            <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+              <Font family="zen_kaku_gothic_new_medium" size="13" color="#BFB7A8">H --°  L --°</Font>
+            </Text>
+          </PartText>
+        </Default>
+      </Condition>
+      <PartText x="213" y="266" width="98" height="20">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="13" color="#DED5C3">HEART RATE</Font>
+        </Text>
+      </PartText>
+      <Group name="icon_heart_218_292" x="218" y="292" width="24" height="24" scaleX="1.0416666666666667" scaleY="1.0416666666666667" pivotX="0" pivotY="0">
+        <PartDraw x="0" y="0" width="24" height="24">
+          <Line startX="6" startY="7" endX="12" endY="14">
+            <Stroke color="#C98275" thickness="11" cap="ROUND" />
+          </Line>
+          <Line startX="18" startY="7" endX="12" endY="14">
+            <Stroke color="#C98275" thickness="11" cap="ROUND" />
+          </Line>
+        </PartDraw>
+      </Group>
+      <PartText x="337" y="266" width="98" height="20">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="13" color="#DED5C3">STEPS</Font>
+        </Text>
+      </PartText>
+      <Group name="icon_walk_344_298" x="344" y="298" width="24" height="24" scaleX="0.7916666666666666" scaleY="0.7916666666666666" pivotX="0" pivotY="0">
+        <PartDraw x="0" y="0" width="24" height="24">
+          <Ellipse x="12" y="1" width="5" height="5">
+            <Fill color="#DED5C3" />
+          </Ellipse>
+          <Line startX="13" startY="8" endX="10" endY="14">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="12" startY="9" endX="7" endY="10">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="7" startY="10" endX="5" endY="14">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="12" startY="10" endX="17" endY="13">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="10" startY="14" endX="16" endY="17">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="16" startY="17" endX="15" endY="23">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="10" startY="14" endX="8" endY="18">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+          <Line startX="8" startY="18" endX="3" endY="21">
+            <Stroke color="#DED5C3" thickness="2.2" cap="ROUND" />
+          </Line>
+        </PartDraw>
+      </Group>
+      <PartText x="104" y="344" width="152" height="20">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="13" color="#DED5C3">SUNRISE / SUNSET</Font>
+        </Text>
+      </PartText>
+      <Group name="icon_sun_event_126_371" x="126" y="371" width="24" height="24" scaleX="1.3333333333333333" scaleY="1.3333333333333333" pivotX="0" pivotY="0">
+        <PartDraw x="0" y="0" width="24" height="24">
+          <Line startX="5.0" startY="18.0" endX="5.134503037177387" endY="16.6343677458871">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="5.134503037177387" startY="16.6343677458871" endX="5.532843272420992" endY="15.321215973444373">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="5.532843272420992" startY="15.321215973444373" endX="6.179712713882182" endY="14.111008368862787">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="6.179712713882182" startY="14.111008368862787" endX="7.050252531694166" endY="13.050252531694168">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="7.050252531694166" startY="13.050252531694168" endX="8.111008368862784" endY="12.179712713882182">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="8.111008368862784" startY="12.179712713882182" endX="9.321215973444367" endY="11.532843272420994">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="9.321215973444367" startY="11.532843272420994" endX="10.634367745887099" endY="11.134503037177389">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="10.634367745887099" startY="11.134503037177389" endX="11.999999999999998" endY="11.0">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="11.999999999999998" startY="11.0" endX="13.365632254112898" endY="11.134503037177387">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="13.365632254112898" startY="11.134503037177387" endX="14.678784026555629" endY="11.532843272420994">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="14.678784026555629" startY="11.532843272420994" endX="15.888991631137213" endY="12.179712713882182">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="15.888991631137213" startY="12.179712713882182" endX="16.94974746830583" endY="13.050252531694166">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="16.94974746830583" startY="13.050252531694166" endX="17.820287286117818" endY="14.111008368862784">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="17.820287286117818" startY="14.111008368862784" endX="18.467156727579006" endY="15.321215973444367">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="18.467156727579006" startY="15.321215973444367" endX="18.86549696282261" endY="16.634367745887097">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="18.86549696282261" startY="16.634367745887097" endX="19.0" endY="18.0">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="2.0" startY="18.0" endX="0.0" endY="18.0">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="3.339745962155611" startY="13.000000000000002" endX="1.6076951545867342" endY="12.000000000000004">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="6.999999999999996" startY="9.339745962155616" endX="5.999999999999995" endY="7.6076951545867395">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="11.999999999999998" startY="8.0" endX="11.999999999999998" endY="6.0">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="16.999999999999993" startY="9.33974596215561" endX="17.999999999999993" endY="7.607695154586732">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="20.66025403784439" startY="13.000000000000004" endX="22.392304845413264" endY="12.000000000000004">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="22.0" startY="17.999999999999996" endX="24.0" endY="17.999999999999996">
+            <Stroke color="#DED5C3" thickness="1.2" cap="BUTT" />
+          </Line>
+          <Line startX="0" startY="18" endX="24" endY="18">
+            <Stroke color="#DED5C3" thickness="1.3" cap="BUTT" />
+          </Line>
+          <Line startX="3" startY="21" endX="21" endY="21">
+            <Stroke color="#DED5C3" thickness="1" cap="BUTT" />
+          </Line>
+        </PartDraw>
+      </Group>
+      <PartText x="298" y="344" width="96" height="20">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="13" color="#DED5C3">FEELS LIKE</Font>
+        </Text>
+      </PartText>
+      <Group name="icon_thermometer_305_371" x="305" y="371" width="24" height="24" scaleX="1.0" scaleY="1.0" pivotX="0" pivotY="0">
+        <PartDraw x="0" y="0" width="24" height="24">
+          <Ellipse x="7" y="14" width="10" height="9">
+            <Stroke color="#DED5C3" thickness="1.3" />
+          </Ellipse>
+          <Line startX="9" startY="15" endX="9" endY="4">
+            <Stroke color="#DED5C3" thickness="1.3" cap="ROUND" />
+          </Line>
+          <Line startX="9" startY="4" endX="10" endY="2">
+            <Stroke color="#DED5C3" thickness="1.3" cap="ROUND" />
+          </Line>
+          <Line startX="10" startY="2" endX="14" endY="2">
+            <Stroke color="#DED5C3" thickness="1.3" cap="ROUND" />
+          </Line>
+          <Line startX="14" startY="2" endX="15" endY="4">
+            <Stroke color="#DED5C3" thickness="1.3" cap="ROUND" />
+          </Line>
+          <Line startX="15" startY="4" endX="15" endY="15">
+            <Stroke color="#DED5C3" thickness="1.3" cap="ROUND" />
+          </Line>
+          <Line startX="12" startY="6" endX="12" endY="18">
+            <Stroke color="#DED5C3" thickness="1.6" cap="ROUND" />
+          </Line>
+          <Ellipse x="10" y="16" width="4" height="5">
+            <Fill color="#DED5C3" />
+          </Ellipse>
+        </PartDraw>
+      </Group>
+    </Group>
+    <ComplicationSlot slotId="1" name="heart_rate" x="246" y="286" width="67" height="52" supportedTypes="SHORT_TEXT LONG_TEXT RANGED_VALUE GOAL_PROGRESS EMPTY" displayName="@string/slot_1" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="67" height="52" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <DefaultProviderPolicy defaultSystemProvider="HEART_RATE" defaultSystemProviderType="SHORT_TEXT" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="0" y="32" width="67" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">bpm</Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="LONG_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="0" y="32" width="67" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">bpm</Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.RANGED_VALUE_VALUE]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="0" y="32" width="67" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">bpm</Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="GOAL_PROGRESS">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="0" y="0" width="67" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.GOAL_PROGRESS_VALUE]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="0" y="32" width="67" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">bpm</Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="EMPTY">
+        <PartText x="0" y="0" width="67" height="32">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+            <Font family="rajdhani_semibold" size="33" color="#DED5C3">--</Font>
+          </Text>
+        </PartText>
+        <PartText x="0" y="32" width="67" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">bpm</Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="4" name="steps" x="337" y="284" width="104" height="53" supportedTypes="SHORT_TEXT LONG_TEXT RANGED_VALUE GOAL_PROGRESS EMPTY" displayName="@string/slot_4" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="104" height="53" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="35" y="32" width="69" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">steps</Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="LONG_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="35" y="32" width="69" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">steps</Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.RANGED_VALUE_VALUE]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="35" y="32" width="69" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">steps</Font>
+          </Text>
+        </PartText>
+        <Condition>
+          <Expressions>
+            <Expression name="valid_goal">[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN]</Expression>
+          </Expressions>
+          <Compare expression="valid_goal">
+            <PartDraw x="0" y="0" width="33" height="49">
+              <Arc centerX="16" centerY="24" width="31" height="31" startAngle="0" endAngle="360">
+                <Stroke color="#DED5C3" thickness="2" cap="ROUND" />
+                <Transform target="endAngle" value="clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]), 0, 1) * 360" />
+              </Arc>
+            </PartDraw>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="GOAL_PROGRESS">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="35" y="0" width="69" height="32">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="rajdhani_semibold" size="33" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.GOAL_PROGRESS_VALUE]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+        <PartText x="35" y="32" width="69" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">steps</Font>
+          </Text>
+        </PartText>
+        <Condition>
+          <Expressions>
+            <Expression name="valid_goal">[COMPLICATION.GOAL_PROGRESS_TARGET_VALUE] &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="valid_goal">
+            <PartDraw x="0" y="0" width="33" height="49">
+              <Arc centerX="16" centerY="24" width="31" height="31" startAngle="0" endAngle="360">
+                <Stroke color="#DED5C3" thickness="2" cap="ROUND" />
+                <Transform target="endAngle" value="clamp([COMPLICATION.GOAL_PROGRESS_VALUE] / [COMPLICATION.GOAL_PROGRESS_TARGET_VALUE], 0, 1) * 360" />
+              </Arc>
+            </PartDraw>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <PartText x="35" y="0" width="69" height="32">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+            <Font family="rajdhani_semibold" size="33" color="#DED5C3">--</Font>
+          </Text>
+        </PartText>
+        <PartText x="35" y="32" width="69" height="17">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+            <Font family="zen_kaku_gothic_new_medium" size="12" color="#BFB7A8">steps</Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="18" name="sunrise_sunset" x="118" y="367" width="140" height="40" supportedTypes="SHORT_TEXT LONG_TEXT RANGED_VALUE EMPTY" displayName="@string/slot_18" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="140" height="40" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <DefaultProviderPolicy defaultSystemProvider="SUNRISE_SUNSET" defaultSystemProviderType="SHORT_TEXT" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="42" y="0" width="98" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="42" y="0" width="98" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--:--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="LONG_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="42" y="0" width="98" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="42" y="0" width="98" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--:--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="42" y="0" width="98" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="42" y="0" width="98" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--:--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <PartText x="42" y="0" width="98" height="40">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+            <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--:--</Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="19" name="feels_like" x="292" y="363" width="110" height="40" supportedTypes="SHORT_TEXT LONG_TEXT RANGED_VALUE EMPTY" displayName="@string/slot_19" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="110" height="40" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="32" y="0" width="78" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="32" y="0" width="78" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--°</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="LONG_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="32" y="0" width="78" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="32" y="0" width="78" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--°</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <PartText x="32" y="0" width="78" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Default>
+            <PartText x="32" y="0" width="78" height="40">
+              <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+                <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--°</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <PartText x="32" y="0" width="78" height="40">
+          <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="TRUE">
+            <Font family="zen_kaku_gothic_new_medium" size="27" color="#DED5C3">--°</Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
+    <Group name="ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <DigitalClock x="107" y="200" width="310" height="76" scaleX="0.86" pivotX="0" pivotY="0">
+        <TimeText x="0" y="0" width="310" height="76" format="hh:mm" hourFormat="24" align="CENTER">
+          <Font family="orbitron_semibold" size="84.27669902912622" color="#BDB5A5" />
+        </TimeText>
+      </DigitalClock>
+      <PartText x="150" y="291" width="180" height="20">
+        <Text align="CENTER" ellipsis="TRUE" maxLines="1" isAutoSize="FALSE">
+          <Font family="zen_kaku_gothic_new_medium" size="15" color="#DED5C3">
+            <Template>%s  %s %02d<Parameter expression="[DAY_OF_WEEK_S]" />
+              <Parameter expression="[MONTH_S]" />
+              <Parameter expression="[DAY]" />
+            </Template>
+          </Font>
+        </Text>
+        <Localization locales="en_US" />
+      </PartText>
+    </Group>
+  </Scene>
+</WatchFace>
