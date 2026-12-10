@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">YoRHa Expedition Weather</string>
+  <string name="slot_1">01 · Heart rate</string>
+  <string name="slot_4">04 · Steps</string>
+  <string name="slot_18">18 · Sunrise / sunset</string>
+  <string name="slot_19">19 · Feels like</string>
+</resources>
