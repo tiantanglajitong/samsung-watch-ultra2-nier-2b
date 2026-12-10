@@ -1,0 +1,47 @@
+app/src/main/res/drawable-nodpi/background.png: Warning: The resource R.drawable.background appears to be unused [UnusedResources]
+app/src/main/res/values/strings.xml:4: Warning: The resource R.string.slot_1 appears to be unused [UnusedResources]
+  <string name="slot_1">01 · Heart rate</string>
+          ~~~~~~~~~~~~~
+app/src/main/res/values/strings.xml:5: Warning: The resource R.string.slot_4 appears to be unused [UnusedResources]
+  <string name="slot_4">04 · Steps</string>
+          ~~~~~~~~~~~~~
+app/src/main/res/values/strings.xml:6: Warning: The resource R.string.slot_18 appears to be unused [UnusedResources]
+  <string name="slot_18">18 · Sunrise / sunset</string>
+          ~~~~~~~~~~~~~~
+app/src/main/res/values/strings.xml:7: Warning: The resource R.string.slot_19 appears to be unused [UnusedResources]
+  <string name="slot_19">19 · Feels like</string>
+          ~~~~~~~~~~~~~~
+app/src/main/res/xml/watch_face_info.xml:2: Warning: The resource R.xml.watch_face_info appears to be unused [UnusedResources]
+<WatchFaceInfo>
+^
+app/src/main/res/raw/watchface.xml:2: Warning: The resource R.raw.watchface appears to be unused [UnusedResources]
+<WatchFace width="480" height="480" clipShape="CIRCLE">
+^
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+app/src/main/res/drawable-nodpi/preview.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+
+   Explanation for issues of type "IconLauncherShape":
+   According to the Android Design Guide
+   (https://d.android.com/r/studio-ui/designer/material/iconography) your
+   launcher icons should "use a distinct silhouette", a "three-dimensional,
+   front view, with a slight perspective as if viewed from above, so that
+   users perceive some depth."
+
+   The unique silhouette implies that your launcher icon should not be a
+   filled square.
+
+0 errors, 8 warnings

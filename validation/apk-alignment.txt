@@ -1,0 +1,12 @@
+Verifying alignment of dist/YoRHa_Expedition_Weather_1.3.1_debug.apk (4)...
+      87 META-INF/com/android/build/gradle/app-metadata.properties (OK - compressed)
+     188 AndroidManifest.xml (OK - compressed)
+    1020 res/drawable-nodpi-v4/background.png (OK)
+ 2146420 res/drawable-nodpi-v4/preview.png (OK)
+ 3329732 res/font/orbitron_semibold.ttf (OK - compressed)
+ 3342412 res/font/rajdhani_semibold.ttf (OK - compressed)
+ 3493958 res/font/zen_kaku_gothic_new_medium.ttf (OK - compressed)
+ 4932851 res/raw/watchface.xml (OK - compressed)
+ 4938459 res/xml/watch_face_info.xml (OK - compressed)
+ 4938772 resources.arsc (OK)
+Verification succesful

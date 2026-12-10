@@ -1,0 +1,6 @@
+Testing Quick Look thumbnails with files:
+	previews/layout-active.svg
+	previews/layout-ambient.svg
+* previews/layout-ambient.svg produced one thumbnail
+* previews/layout-active.svg produced one thumbnail
+Done producing thumbnails

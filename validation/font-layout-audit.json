@@ -1,0 +1,218 @@
+{
+  "source": "Bundled font outlines, offline layout; not a WFF runtime screenshot.",
+  "static_text": [
+    {
+      "text": "YoRHa",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 23.0,
+      "preview_size": 23.0,
+      "advance": 69.207,
+      "box_width": 106.0,
+      "fits_width": true
+    },
+    {
+      "text": "E X P E D I T I O N",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 10.0,
+      "preview_size": 10.0,
+      "advance": 81.13,
+      "box_width": 113.0,
+      "fits_width": true
+    },
+    {
+      "text": "--%",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 15.0,
+      "preview_size": 15.0,
+      "advance": 24.345,
+      "box_width": 43.0,
+      "fits_width": true
+    },
+    {
+      "text": "10:08",
+      "font": "orbitron_semibold",
+      "requested_size": 84.27669902912622,
+      "preview_size": 84.277,
+      "advance": 263.28,
+      "box_width": 310.0,
+      "fits_width": true
+    },
+    {
+      "text": "THU  DEC 10",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 17.0,
+      "preview_size": 17.0,
+      "advance": 95.319,
+      "box_width": 189.0,
+      "fits_width": true
+    },
+    {
+      "text": "WEATHER",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 13.0,
+      "preview_size": 13.0,
+      "advance": 59.579,
+      "box_width": 116.0,
+      "fits_width": true
+    },
+    {
+      "text": "--\u00b0",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 27.0,
+      "preview_size": 27.0,
+      "advance": 40.176,
+      "box_width": 84.0,
+      "fits_width": true
+    },
+    {
+      "text": "?",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 25.0,
+      "preview_size": 25.0,
+      "advance": 12.525,
+      "box_width": 34.0,
+      "fits_width": true
+    },
+    {
+      "text": "H --\u00b0  L --\u00b0",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 13.0,
+      "preview_size": 13.0,
+      "advance": 69.537,
+      "box_width": 119.0,
+      "fits_width": true
+    },
+    {
+      "text": "HEART RATE",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 13.0,
+      "preview_size": 13.0,
+      "advance": 76.921,
+      "box_width": 98.0,
+      "fits_width": true
+    },
+    {
+      "text": "STEPS",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 13.0,
+      "preview_size": 13.0,
+      "advance": 39.559,
+      "box_width": 98.0,
+      "fits_width": true
+    },
+    {
+      "text": "SUNRISE / SUNSET",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 13.0,
+      "preview_size": 13.0,
+      "advance": 115.999,
+      "box_width": 152.0,
+      "fits_width": true
+    },
+    {
+      "text": "FEELS LIKE",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 13.0,
+      "preview_size": 13.0,
+      "advance": 67.47,
+      "box_width": 96.0,
+      "fits_width": true
+    },
+    {
+      "text": "--",
+      "font": "rajdhani_semibold",
+      "requested_size": 33.0,
+      "preview_size": 33.0,
+      "advance": 20.592,
+      "box_width": 67.0,
+      "fits_width": true
+    },
+    {
+      "text": "bpm",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 12.0,
+      "preview_size": 12.0,
+      "advance": 23.112,
+      "box_width": 67.0,
+      "fits_width": true
+    },
+    {
+      "text": "--",
+      "font": "rajdhani_semibold",
+      "requested_size": 33.0,
+      "preview_size": 33.0,
+      "advance": 20.592,
+      "box_width": 69.0,
+      "fits_width": true
+    },
+    {
+      "text": "steps",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 12.0,
+      "preview_size": 12.0,
+      "advance": 28.68,
+      "box_width": 69.0,
+      "fits_width": true
+    },
+    {
+      "text": "--:--",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 27.0,
+      "preview_size": 27.0,
+      "advance": 52.785,
+      "box_width": 98.0,
+      "fits_width": true
+    },
+    {
+      "text": "--\u00b0",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 27.0,
+      "preview_size": 27.0,
+      "advance": 40.176,
+      "box_width": 78.0,
+      "fits_width": true
+    },
+    {
+      "text": "10:08",
+      "font": "orbitron_semibold",
+      "requested_size": 84.27669902912622,
+      "preview_size": 84.277,
+      "advance": 263.28,
+      "box_width": 310.0,
+      "fits_width": true
+    },
+    {
+      "text": "THU  DEC 10",
+      "font": "zen_kaku_gothic_new_medium",
+      "requested_size": 15.0,
+      "preview_size": 15.0,
+      "advance": 84.105,
+      "box_width": 180.0,
+      "fits_width": true
+    }
+  ],
+  "clocks": [
+    {
+      "font_size": 84.27669902912622,
+      "max_advance": 300.615,
+      "max_ink_height": 60.764,
+      "box": [
+        310.0,
+        78.0
+      ],
+      "horizontal_scale": 0.84,
+      "fits_all_1440_times": true
+    },
+    {
+      "font_size": 84.27669902912622,
+      "max_advance": 300.615,
+      "max_ink_height": 60.764,
+      "box": [
+        310.0,
+        76.0
+      ],
+      "horizontal_scale": 0.86,
+      "fits_all_1440_times": true
+    }
+  ]
+}

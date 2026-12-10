@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=YoRHa Local Debug, O=Private, C=GB
+Signer #1 certificate SHA-256 digest: b2bdc362a4047dbdd69be908ac4b21878442d0fe4eca5f9cbc538ac61499ef34
+Signer #1 certificate SHA-1 digest: 9cc91f6049b53e6d3cdb9bec63002c48a6caf084
+Signer #1 certificate MD5 digest: 3a281f4d45cf1fd9c457c40c0bae058d
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ff22ff5a38f464b22d64e7cd76e2c7d84592656a10c50e7af4646c0e44413e5e
+Signer #1 public key SHA-1 digest: c5f193d58109a63fcb31ad57f0359e12eccba532
+Signer #1 public key MD5 digest: 8a37551b3edb9f077c29ffa86910532d

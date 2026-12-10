@@ -1,0 +1,67 @@
+{
+  "slot_count": 4,
+  "slots": [
+    {
+      "slot": "1",
+      "bounds": [
+        246.0,
+        286.0,
+        67.0,
+        52.0
+      ],
+      "furthest_corner": 122.201,
+      "inside_circle": true
+    },
+    {
+      "slot": "4",
+      "bounds": [
+        337.0,
+        284.0,
+        104.0,
+        53.0
+      ],
+      "furthest_corner": 223.182,
+      "inside_circle": true
+    },
+    {
+      "slot": "18",
+      "bounds": [
+        118.0,
+        367.0,
+        140.0,
+        40.0
+      ],
+      "furthest_corner": 206.816,
+      "inside_circle": true
+    },
+    {
+      "slot": "19",
+      "bounds": [
+        292.0,
+        363.0,
+        110.0,
+        40.0
+      ],
+      "furthest_corner": 229.811,
+      "inside_circle": true
+    }
+  ],
+  "aod_padded_rectangles": [
+    [
+      105.0,
+      198.0,
+      270.6,
+      80.0
+    ],
+    [
+      148.0,
+      289.0,
+      184.0,
+      24.0
+    ]
+  ],
+  "aod_area_upper_bound": 26064.0,
+  "circle_area": 180955.73684677208,
+  "aod_upper_bound_percent": 14.404,
+  "method": "Conservative sum of full text bounding rectangles plus 2px padding, not a battery-life measurement."
+}

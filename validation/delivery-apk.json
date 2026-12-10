@@ -1,0 +1,11 @@
+{
+  "package": "com.yorha.expedition.weather",
+  "version_name": "1.3.1",
+  "version_code": 14,
+  "filename": "YoRHa_Expedition_Weather_1.3.1_debug.apk",
+  "bytes": 4945528,
+  "sha256": "50587b173cc0c8c6c758114d32af8c703f4f892e87564712aefca59ea7ea6e5c",
+  "signature": "PASS",
+  "certificate_sha256": "b2bdc362a4047dbdd69be908ac4b21878442d0fe4eca5f9cbc538ac61499ef34",
+  "alignment": "PASS"
+}
